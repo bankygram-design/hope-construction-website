@@ -1,4 +1,4 @@
-// Hope Construction site script
+// Hope & Truss site script
 
 // Mobile menu
 const menuToggle = document.querySelector('.menu-toggle');
@@ -53,7 +53,7 @@ if (form) {
       `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\n\n${message}`
     );
 
-    window.location.href = `mailto:hello@hopeconstruction.ng?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:barcaroyz7@gmail.com?subject=${subject}&body=${body}`;
     if (status) status.textContent = 'Your email app is opening with the message ready to send.';
   });
 }

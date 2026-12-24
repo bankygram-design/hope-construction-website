@@ -1,4 +1,4 @@
-/* Hope Construction site styles */
+/* Hope & Truss site styles */
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -81,17 +81,8 @@ p:last-child { margin-bottom: 0; }
   height: 78px;
 }
 .brand { display: flex; align-items: center; gap: 12px; }
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 4px;
-  background: var(--green);
-  color: var(--gold);
-  flex: none;
-}
-.brand-mark svg { width: 24px; height: 24px; }
+.brand-mark { display: block; width: 48px; flex: none; }
+.brand-mark img { display: block; width: 100%; height: auto; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-text strong {
   font-size: 1.02rem;
@@ -100,10 +91,11 @@ p:last-child { margin-bottom: 0; }
   text-transform: uppercase;
   color: var(--green);
 }
+.brand-text strong i { font-style: normal; color: var(--gold-dark); }
 .brand-text span {
-  font-size: .6rem;
+  font-size: .52rem;
   font-weight: 600;
-  letter-spacing: .3em;
+  letter-spacing: .15em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -542,7 +534,8 @@ p:last-child { margin-bottom: 0; }
 }
 .site-footer .brand-text strong { color: #fff; }
 .site-footer .brand-text span { color: rgba(255, 255, 255, .55); }
-.site-footer .brand-mark { background: rgba(255, 255, 255, .08); }
+.site-footer .brand-mark { background: #fff; padding: 5px 6px; border-radius: 5px; width: 56px; }
+.site-footer .brand-text strong i { color: var(--gold); }
 .footer-grid p { margin-top: 18px; max-width: 34ch; font-size: .93rem; }
 .site-footer h4 { color: #fff; margin-bottom: 18px; }
 .site-footer ul { margin: 0; padding: 0; list-style: none; }
@@ -616,5 +609,5 @@ p:last-child { margin-bottom: 0; }
   .hero-actions .btn { width: 100%; }
   .cta-actions { width: 100%; }
   .cta-actions .btn { width: 100%; }
-  .brand-text span { font-size: .54rem; letter-spacing: .24em; }
+  .brand-text span { font-size: .46rem; letter-spacing: .1em; }
 }

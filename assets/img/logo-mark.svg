@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 88" role="img" aria-label="Hope &amp; Truss">
+  <polygon points="9,78 17,64 24,76" fill="#c9982f"/>
+  <polygon points="111,78 103,64 96,76" fill="#c9982f"/>
+  <g fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="miter" stroke-linecap="square">
+    <path d="M43 78 L4 81 L60 5 L116 81 L77 78"/>
+    <path d="M60 5 L43 78"/>
+    <path d="M60 5 L77 78"/>
+    <path d="M54.9 27 L65.1 27"/>
+    <path d="M49.1 52 L70.9 52"/>
+    <path d="M31.3 44 L50.9 44"/>
+    <path d="M40.9 31 L50.9 44"/>
+    <path d="M53.9 31 L31.3 44"/>
+    <path d="M31.3 44 L44.9 70"/>
+    <path d="M50.9 44 L12.1 70"/>
+    <path d="M88.7 44 L69.1 44"/>
+    <path d="M79.1 31 L69.1 44"/>
+    <path d="M66.1 31 L88.7 44"/>
+    <path d="M88.7 44 L75.1 70"/>
+    <path d="M69.1 44 L107.9 70"/>
+  </g>
+</svg>
