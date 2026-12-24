@@ -210,7 +210,7 @@ p:last-child { margin-bottom: 0; }
 .stats { background: var(--green); color: #fff; }
 .stats .wrap {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   padding-top: 0;
   padding-bottom: 0;
 }
